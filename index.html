@@ -170,7 +170,7 @@
   </div>
 </div>
 
-<!-- [핵심 화면] 토스증권 (아이로보틱스 종가 1,691원 기준 업데이트) -->
+<!-- [핵심 화면] 토스증권 (아이로보틱스 1,965원 기준 업데이트) -->
 <div id="screen-securities" class="screen" style="background:#ffffff;padding-bottom:100px;">
   <div style="padding:12px 20px 4px;display:flex;justify-content:flex-end;align-items:center;gap:18px;background:#fff;">
     <button style="background:none;border:none;color:#4e5968;cursor:pointer;" onclick="triggerAction()"><svg style="width:22px;height:22px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg></button>
@@ -223,14 +223,14 @@
     </div>
   </div>
 
-  <!-- 내 투자 총 평가금액 & 수익률 (아이로보틱스 1,691원 마감 기준 합산) -->
+  <!-- 내 투자 총 평가금액 & 수익률 (아이로보틱스 1,965원 기준 합산) -->
   <div style="padding:0 20px 18px;">
     <div style="font-size:15px;font-weight:800;color:#333d4b;margin-bottom:6px;">내 투자</div>
     <div style="font-size:28px;font-weight:900;color:#191f28;letter-spacing:-.6px;display:flex;align-items:center;gap:4px;">
-      <span id="sec-total-eval">1,351,238원</span>
+      <span id="sec-total-eval">1,569,890원</span>
       <svg style="width:20px;height:20px;color:#8b95a1;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"></polyline></svg>
     </div>
-    <div style="font-size:14.5px;font-weight:700;color:#3182f6;margin-top:4px;" id="sec-total-profit">-792,309원 (37.0%)</div>
+    <div style="font-size:14.5px;font-weight:700;color:#3182f6;margin-top:4px;" id="sec-total-profit">-573,657원 (26.8%)</div>
 
     <div style="display:flex;justify-content:space-between;align-items:center;margin-top:18px;">
       <button class="toss-pill-btn" style="font-size:12.5px;padding:7px 12px;" onclick="triggerAction()">직접 설정한 순 ∨</button>
@@ -247,9 +247,9 @@
     </div>
   </div>
 
-  <!-- 국내주식 섹션: 아이로보틱스 798주 (평단 2,685원 / 종가 1,691원 / 평가금 1,349,418원 / -37.0%) -->
+  <!-- 국내주식 섹션: 아이로보틱스 798주 (평단 2,685원 / 현재가 1,965원 / 평가금 1,568,070원 / -26.8%) -->
   <div style="padding:10px 20px 8px;display:flex;justify-content:space-between;align-items:center;">
-    <div style="font-size:15px;font-weight:800;color:#191f28;">국내주식 <span style="color:#3182f6;margin-left:4px;">-37.0%</span> <span style="color:#8b95a1;font-size:13px;">&gt;</span></div>
+    <div style="font-size:15px;font-weight:800;color:#191f28;">국내주식 <span style="color:#3182f6;margin-left:4px;">-26.8%</span> <span style="color:#8b95a1;font-size:13px;">&gt;</span></div>
     <svg style="width:16px;height:16px;color:#8b95a1;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"></polyline></svg>
   </div>
 
@@ -267,8 +267,8 @@
       </div>
     </div>
     <div style="text-align:right;">
-      <div style="font-size:16px;font-weight:800;color:#191f28;" class="stock-val" data-eval="1,349,418원" data-cur="1,691원">1,349,418원</div>
-      <div style="font-size:12.5px;font-weight:700;color:#3182f6;margin-top:2px;">-793,212 (37.0%)</div>
+      <div style="font-size:16px;font-weight:800;color:#191f28;" class="stock-val" data-eval="1,568,070원" data-cur="1,965원">1,568,070원</div>
+      <div style="font-size:12.5px;font-weight:700;color:#3182f6;margin-top:2px;">-574,560 (26.8%)</div>
     </div>
   </div>
 
@@ -326,7 +326,7 @@
 
   <div style="height:10px;background:#f2f4f6;"></div>
 
-  <!-- 최근 본 종목 (1,691원 반영) -->
+  <!-- 최근 본 종목 (1,965원 / +2.3% 반영) -->
   <div id="recent-viewed-box" style="padding:20px;">
     <div style="font-size:17px;font-weight:800;color:#191f28;">최근 본 종목</div>
     <div style="font-size:12.5px;color:#8b95a1;margin-top:4px;margin-bottom:16px;">오늘 누적 거래량을 어제 이맘때와 비교했어요.</div>
@@ -345,8 +345,8 @@
       </div>
       <div style="display:flex;align-items:center;gap:12px;">
         <div style="text-align:right;" onclick="openStockDetail('irobotics')">
-          <div style="font-size:15px;font-weight:800;color:#f04452;">+7.8%</div>
-          <div style="font-size:12.5px;color:#6b7684;margin-top:1px;">1,691원</div>
+          <div style="font-size:15px;font-weight:800;color:#f04452;">+2.3%</div>
+          <div style="font-size:12.5px;color:#6b7684;margin-top:1px;">1,965원</div>
         </div>
         <button onclick="document.getElementById('recent-viewed-box').style.display='none'" style="background:none;border:none;color:#adb5bd;font-size:15px;cursor:pointer;padding:4px;">✕</button>
       </div>
@@ -398,7 +398,7 @@
   </div>
 </div>
 
-<!-- [상세 화면] 토스증권 종목 상세 (1,691원 종가마감 반영) -->
+<!-- [상세 화면] 토스증권 종목 상세 (첨부 스크린샷 1,965원 / +45원 (2.3%) / 최고 2,035원 / 최저 1,908원 차트 반영) -->
 <div id="screen-stock-detail" class="screen" style="background:#ffffff;padding-bottom:96px;">
   <div style="padding:12px 20px 8px;display:flex;align-items:center;justify-content:space-between;">
     <button onclick="switchScreen('screen-securities')" style="background:none;border:none;color:#191f28;cursor:pointer;display:flex;align-items:center;padding:2px;"><svg style="width:24px;height:24px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="15 18 9 12 15 6"></polyline></svg></button>
@@ -414,8 +414,12 @@
       <span style="font-size:17px;font-weight:800;color:#191f28;" id="sd-title">아이로보틱스</span>
       <span style="width:18px;height:18px;border-radius:50%;background:#f2f4f6;color:#8b95a1;font-size:10px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;">Q</span>
     </div>
-    <div style="font-size:32px;font-weight:900;color:#191f28;margin-top:4px;letter-spacing:-.8px;" id="sd-price">1,691원</div>
-    <div style="font-size:14.5px;font-weight:700;color:#6b7684;margin-top:4px;" id="sd-change">어제보다 <span style="color:#f04452;">+122원 (7.8%)</span></div>
+    <div style="font-size:32px;font-weight:900;color:#191f28;margin-top:4px;letter-spacing:-.8px;" id="sd-price">1,965원</div>
+    <div style="font-size:14.5px;font-weight:700;color:#6b7684;margin-top:4px;" id="sd-change">어제보다 <span style="color:#f04452;">+45원 (2.3%)</span></div>
+    <div style="font-size:12.5px;font-weight:600;color:#8b95a1;margin-top:4px;display:flex;align-items:center;gap:4px;" id="sd-sub-status">
+      <span>실시간 주문 가능</span>
+      <span style="width:14px;height:14px;border-radius:50%;border:1px solid #ced4da;color:#8b95a1;font-size:9px;display:inline-flex;align-items:center;justify-content:center;">?</span>
+    </div>
   </div>
 
   <div class="sd-tabs">
@@ -426,25 +430,25 @@
     <div class="sd-tab" id="sd-tab-comm" onclick="triggerAction()">커뮤니티</div>
   </div>
 
-  <!-- [서브뷰 1] 차트 탭 -->
+  <!-- [서브뷰 1] 차트 탭 (IMG_3838 차트 파형 1:1 반영) -->
   <div id="sd-view-chart" style="padding:16px 20px;">
     <div style="display:flex;align-items:center;gap:6px;font-size:13px;font-weight:700;color:#6b7684;margin-bottom:14px;">
       <span style="width:16px;height:16px;border-radius:50%;border:1.5px solid #adb5bd;display:inline-flex;align-items:center;justify-content:center;font-size:10px;">✓</span>
       <span>자세한 차트</span>
     </div>
 
-    <div style="font-size:11.5px;font-weight:700;color:#f04452;margin-bottom:2px;" id="sd-high-label">최고 1,725원</div>
+    <div style="font-size:11.5px;font-weight:700;color:#f04452;margin-bottom:2px;" id="sd-high-label">최고 2,035원</div>
 
     <div style="position:relative;height:195px;display:flex;align-items:center;">
       <svg style="width:100%;height:185px;overflow:visible;" viewBox="0 0 320 170" fill="none" id="sd-chart-svg">
         <line x1="0" y1="145" x2="320" y2="145" stroke="#e5e8eb" stroke-width="1.2" stroke-dasharray="3 3"/>
-        <path d="M2 88 L8 112 L13 138 L17 152 L22 135 L27 110 L31 65 L35 38 L39 58 L44 52 L49 58 L54 68 L60 72 L65 62 L70 68 L76 62 L82 48 L87 58 L92 66 L98 55 L103 28 L108 55 L113 62 L119 42 L124 62 L129 66 L135 55 L140 62 L146 48 L152 60 L158 55 L164 42 L170 46 L176 45" stroke="#f04452" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-        <circle cx="176" cy="45" r="11" fill="#f04452" fill-opacity="0.16"/>
-        <circle cx="176" cy="45" r="4" fill="#f04452"/>
+        <path d="M2 152 L7 110 L12 114 L18 75 L23 82 L28 96 L33 58 L39 76 L44 65 L50 75 L56 62 L62 66 L68 78 L74 70 L80 68 L86 78 L92 65 L98 72 L104 68 L110 74 L116 95 L121 75 L127 52 L133 74 L139 66 L145 78 L151 74 L157 88 L163 92 L169 108 L175 108 L181 96 L187 98 L193 102 L199 102 L205 102 L207 82" stroke="#f04452" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        <circle cx="207" cy="82" r="9" fill="#f04452" fill-opacity="0.16"/>
+        <circle cx="207" cy="82" r="3.8" fill="#f04452"/>
       </svg>
     </div>
 
-    <div style="font-size:11.5px;font-weight:700;color:#3182f6;margin-top:2px;margin-bottom:18px;" id="sd-low-label">최저 1,560원</div>
+    <div style="font-size:11.5px;font-weight:700;color:#3182f6;margin-top:2px;margin-bottom:18px;" id="sd-low-label">최저 1,908원</div>
 
     <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;">
       <div style="display:flex;gap:8px;align-items:center;font-size:13px;font-weight:700;color:#6b7684;">
@@ -474,8 +478,8 @@
   <!-- [서브뷰 2] 내 주식 탭 -->
   <div id="sd-view-mystock" style="display:none;padding:22px 20px;">
     <div style="font-size:14px;color:#8b95a1;font-weight:600;">내 주식</div>
-    <div style="font-size:28px;font-weight:900;color:#191f28;margin-top:4px;" id="sd-ms-eval">1,349,418원</div>
-    <div style="font-size:14.5px;font-weight:700;color:#3182f6;margin-top:4px;" id="sd-ms-profit">-793,212원 (-37.0%)</div>
+    <div style="font-size:28px;font-weight:900;color:#191f28;margin-top:4px;" id="sd-ms-eval">1,568,070원</div>
+    <div style="font-size:14.5px;font-weight:700;color:#3182f6;margin-top:4px;" id="sd-ms-profit">-574,560원 (-26.8%)</div>
 
     <div style="background:#f9fafb;border-radius:18px;padding:18px;margin-top:20px;">
       <div style="display:flex;justify-content:space-between;font-size:14px;margin-bottom:12px;"><span style="color:#6b7684;">1주 평균금액</span><span style="font-weight:800;color:#191f28;" id="sd-ms-avg">2,685원</span></div>
@@ -587,12 +591,12 @@ function updateStockDisplays(){
   });
 }
 
-// 종목 상세 화면 데이터 (아이로보틱스 1,691원 종가마감 기준)
+// 종목 상세 화면 데이터 (아이로보틱스 1,965원 기준 재산정)
 const stocksInfo={
   irobotics:{
-    title:"아이로보틱스",price:"1,691원",changeHtml:'어제보다 <span style="color:#f04452;">+122원 (7.8%)</span>',
-    high:"최고 1,725원",low:"최저 1,560원",
-    qty:"798주",avg:"2,685원",eval:"1,349,418원",cost:"2,142,630원",profit:"-793,212원 (-37.0%)",isLoss:true
+    title:"아이로보틱스",price:"1,965원",changeHtml:'어제보다 <span style="color:#f04452;">+45원 (2.3%)</span>',
+    high:"최고 2,035원",low:"최저 1,908원",
+    qty:"798주",avg:"2,685원",eval:"1,568,070원",cost:"2,142,630원",profit:"-574,560원 (-26.8%)",isLoss:true
   },
   apple:{
     title:"애플",price:"494,028원",changeHtml:'어제보다 <span style="color:#f04452;">+6,120원 (1.3%)</span>',
